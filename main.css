@@ -21,13 +21,13 @@ li a{
   padding:5px;
   align-items: right;
  text-decoration: none;
-  color: #333;
+  color: white;
   font-weight: bold;
   font-size: 1.2rem;
 }
 li a:hover{
-    color: sienna;
-    background-color: #ddd;
+    color: white;
+    background-color: orange;
     border-radius: 5px;
 }
 nav{
@@ -36,7 +36,7 @@ nav{
   align-items: center;
     width: 100%;
     z-index: 10;
-    background: rgba(197, 187, 187, 0.8);
+    background:black;
   position: fixed;
 }
 .header-content {
@@ -52,8 +52,8 @@ nav{
   }
  
  .header-content button{
-   background-color: sienna;
-    color: #faf8f8;
+   background-color: orange;
+    color: white;
     text-align: center;
     padding: 20px 30px;
     border: none;
@@ -61,7 +61,7 @@ nav{
     font-size: large; 
  }
   .header-content button:hover{
-      background-color: #e44012;
+      background-color: orange;
       cursor: pointer;
   }
     .header-content h3 {
@@ -80,7 +80,7 @@ header img{
     position: relative;
     object-fit: cover;
     height: 150vh;
-    opacity: 0.6;
+    /* opacity: 0.6; */
 }
  .program-section {
       text-align: center;
